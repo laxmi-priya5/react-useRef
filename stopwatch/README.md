@@ -1,0 +1,5 @@
+- useRef holds mutable values across renders without causing re-renders.
+- Unlike useState, updating useRef.current doesn’t trigger a re-render.
+- it is more above than using simple variable if we dont want to rerender but it cant mutate .
+- Perfect for storing things like:
+- Timer IDs
